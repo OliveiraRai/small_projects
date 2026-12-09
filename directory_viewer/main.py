@@ -33,3 +33,5 @@ for root, dirs, files in os.walk(top=dirpath, topdown=True):
         dir_level += 1
         for file in files:
             print(f"{spaces * dir_level}{file}")    
+            
+# TODO refactor logic to work on other operational systems
